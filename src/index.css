@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-script: "Great Vibes", cursive;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-cream: #FAF5EE;
+  --color-ivory: #FFFDF9;
+  --color-blush: #F7D1DA;
+  --color-rose: #F2B5C4;
+  --color-pink-cta: #F5C6D0;
+  --color-brown: #5C4534;
+  --color-brown-light: #7A5F4B;
+  --color-olive-gold: #9E9B5B;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #FAF5EE;
+    color: #5C4534;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+  }
+}
+
+.bg-pinstripe {
+  background-color: #FAF5EE;
+  background-image: repeating-linear-gradient(
+    to right,
+    transparent,
+    transparent 18px,
+    rgba(158, 155, 91, 0.06) 18px,
+    rgba(158, 155, 91, 0.06) 19px
+  );
+}
+
+.scallop-frame {
+  position: relative;
+  border: 2px solid #9E9B5B;
+  box-shadow:
+    0 0 0 6px #FAF5EE,
+    0 0 0 8px #F2B5C4,
+    0 18px 40px -15px rgba(92, 69, 52, 0.14);
+}
